@@ -43,7 +43,7 @@ const userSchema = new mongoose.Schema(
 
 const User = mongoose.model("users", userSchema);
 
-// Create user
+// Create user [ POST ]
 app.post("/", async (req, resp) => {
   try {
     await User.create(req.body);
@@ -53,7 +53,7 @@ app.post("/", async (req, resp) => {
   }
 });
 
-// Get all users
+// Get all users [ GET ]
 app.get("/", async (req, resp) => {
   try {
     const result = await User.find();
@@ -74,7 +74,7 @@ app.get("/", async (req, resp) => {
   }
 });
 
-// Get single user
+// Get single user [ GET BY ID ]
 app.get("/:id", async (req, resp) => {
   try {
     const result = await User.findById(req.params.id).select(
@@ -97,7 +97,7 @@ app.get("/:id", async (req, resp) => {
   }
 });
 
-// Update user
+// Update user [ UPDATE ]
 app.put("/:id", async (req, resp) => {
   try {
     const result = await User.findByIdAndUpdate(req.params.id, req.body, {
@@ -126,7 +126,7 @@ app.put("/:id", async (req, resp) => {
   }
 });
 
-// Delete user
+// Delete user [ DELETE ]
 app.delete("/:id", async (req, resp) => {
   try {
     const result = await User.findByIdAndDelete(req.params.id);
