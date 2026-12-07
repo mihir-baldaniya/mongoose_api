@@ -144,3 +144,5 @@ app.delete("/:id", async (req, resp) => {
 });
 
 app.listen(3000, () => console.log("Server running on port 3000"));
+
+// this is for code snippet
