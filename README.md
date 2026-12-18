@@ -47,13 +47,4 @@ The server runs on `http://localhost:3000`.
 | DELETE | `/:id`   | Delete a user     |
 
 ## Example Request Body (POST)
-
-```json
-{
-  "firstName": "John",
-  "lastName": "Doe",
-  "email": "john@example.com",
-  "password": "password123",
-  "gender": "male"
-}
 ```
